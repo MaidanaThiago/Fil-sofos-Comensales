@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Los Filósofos Comensales (Versión Clara)</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <div class="simulation-container">
+        <h1>Simulación: Filósofos Comensales</h1>
+        <div class="table">
+            <h2 class="table-title">Mesa Redonda</h2>
+            <ul class="philosophers">
+                <li class="philosopher" id="philo-0">Filósofo 0</li>
+                <li class="philosopher" id="philo-1">Filósofo 1</li>
+                <li class="philosopher" id="philo-2">Filósofo 2</li>
+                <li class="philosopher" id="philo-3">Filósofo 3</li>
+                <li class="philosopher" id="philo-4">Filósofo 4</li>
+            </ul>
+            <ul class="chopsticks">
+                <li class="chopstick" id="stick-0"></li>
+                <li class="chopstick" id="stick-1"></li>
+                <li class="chopstick" id="stick-2"></li>
+                <li class="chopstick" id="stick-3"></li>
+                <li class="chopstick" id="stick-4"></li>
+            </ul>
+        </div>
+        
+        <div class="controls">
+            <button id="startButton">Iniciar Simulación</button>
+            <div class="status-legend">
+                <span class="status-box thinking"></span> Pensando
+                <span class="status-box hungry"></span> Hambriento
+                <span class="status-box eating"></span> Comiendo
+            </div>
+        </div>
+    </div>
+
+    <script src="semaforo.js"></script>
+</body>
+</html>
